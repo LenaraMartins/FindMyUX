@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FindMyUX — qual método usar para avaliar sua interface</title>
+<meta name="description" content="Ferramenta educacional que guia o aluno na escolha do método de avaliação de uma interface, a partir da árvore de decisão do projeto de IHC.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="topbar">
+  <div class="topbar-in">
+    <button class="brand" data-route="">
+      <svg width="30" height="22" viewBox="0 0 32 24" aria-hidden="true"><path d="M2 12h28" stroke="#1F4E5F" stroke-width="3"/><circle cx="6" cy="12" r="4" fill="#fff" stroke="#3B7A1E" stroke-width="3"/><circle cx="16" cy="12" r="4" fill="#fff" stroke="#C9990A" stroke-width="3"/><circle cx="26" cy="12" r="4" fill="#fff" stroke="#B5301C" stroke-width="3"/></svg>
+      FindMyUX
+    </button>
+    <nav class="mainnav" aria-label="Navegação principal">
+      <a href="#/" data-route="">Início</a>
+      <a href="#/guia" data-route="guia">Guia</a>
+      <a href="#/catalogo" data-route="catalogo">Catálogo</a>
+      <a href="#/comparar" data-route="comparar">Comparador</a>
+      <a href="#/mapa" data-route="mapa">Mapa</a>
+    </nav>
+  </div>
+</div>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="sitefoot">
+  <span>FindMyUX — protótipo, projeto de IHC. Dados do banco de 55 métodos e da árvore de decisão original.</span>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="tree.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
