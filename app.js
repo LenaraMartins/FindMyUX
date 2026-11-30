@@ -256,7 +256,7 @@ function viewHome(){
     <div class="phase-list">${fases}</div>
 
     <h3 class="section-h">De onde vêm os dados</h3>
-    <p class="intro-note">Os métodos e a árvore foram montados a partir do UXEvalMap, do Guia de Conhecimento de Usabilidade (Usability BoK) e de uma revisão de 104 artigos classificados. É um protótipo acadêmico: a indicação ajuda a decidir, mas não substitui o julgamento de quem conduz a avaliação.</p>
+    <p class="intro-note">Os métodos e a árvore foram montados a partir do UXEvalMap, do Guia de Conhecimento de Usabilidade (Usability BoK) e de uma revisão de 104 artigos classificados. A indicação ajuda a decidir, mas não substitui o julgamento de quem conduz a avaliação.</p>
   </div>`;
 }
 function viewGuia(){
